@@ -58,8 +58,6 @@
 | `returnStepMs`  | 25      | Time per 1° during reset in ms              |
 | `placeBlockMs`  | 3000    | Time given to place the block in ms         |
 
-For a true SSD1306 OLED, replace `U8G2_SH1106_128X64_NONAME_F_HW_I2C` with `U8G2_SSD1306_128X64_NONAME_F_HW_I2C`.
-
 ## 📁 Project Structure
 
 ```
